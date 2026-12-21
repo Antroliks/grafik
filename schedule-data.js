@@ -1,5 +1,5 @@
 window.SCHEDULE_DATA = {
-  updatedAt: "2026-12-21 13:49",
+  updatedAt: "2026-12-21 14:30",
   deadlines: [
     { title: "Egzamin: Matematyka Elementarna", date: "2027-01-05", cat: "me" },
     { title: "Deadline STOS: POP (Sekwencje DNA)", date: "2027-01-06", cat: "pop" },
@@ -32,28 +32,34 @@ window.SCHEDULE_DATA = {
     { date: "2026-12-27", start: "10:00", end: "11:45", cat: "me", title: "[ME] Dzień 5: Granice ciągów (liczba e) i szkice z granic" },
     { date: "2026-12-27", start: "12:00", end: "13:00", cat: "am", title: "[AM] Dzień 5: Całki wymierne cz. 1 (trójmian, Δ<0, arctg)" },
 
-    { date: "2026-12-28", start: "10:00", end: "11:45", cat: "me", title: "[ME] Dzień 6: Granice funkcji i Ciągłość z parametrami" },
-    { date: "2026-12-28", start: "12:00", end: "13:00", cat: "am", title: "[AM] Dzień 6: Całki wymierne cz. 2 (dzielenie + ułamki proste)" },
-    { date: "2026-12-28", start: "16:00", end: "17:00", cat: "pop", title: "[POP] Etap 2 + Commit #3: Wyszukaj, Scal i Białko" },
+    { date: "2026-12-28", start: "07:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
+    { date: "2026-12-28", start: "20:15", end: "21:15", cat: "me", title: "[ME] Dzień 6: Granice funkcji i Ciągłość z parametrami" },
+    { date: "2026-12-28", start: "21:15", end: "22:00", cat: "am", title: "[AM] Dzień 6: Całki wymierne cz. 2 (dzielenie + ułamki proste)" },
+    { date: "2026-12-28", start: "22:00", end: "22:45", cat: "pop", title: "[POP] Etap 2 + Commit #3: Wyszukaj, Scal i Białko" },
 
-    { date: "2026-12-29", start: "10:00", end: "11:45", cat: "me", title: "[ME] Dzień 7: Pochodne od zera, Styczna i Różniczka" },
-    { date: "2026-12-29", start: "12:00", end: "13:00", cat: "am", title: "[AM] Dzień 7: Całki trygonometryczne cz. 1 (potęgi sin/cos)" },
+    { date: "2026-12-29", start: "07:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
+    { date: "2026-12-29", start: "20:15", end: "21:15", cat: "me", title: "[ME] Dzień 7: Pochodne od zera, Styczna i Różniczka" },
+    { date: "2026-12-29", start: "21:15", end: "22:00", cat: "am", title: "[AM] Dzień 7: Całki trygonometryczne cz. 1 (potęgi sin/cos)" },
 
-    { date: "2026-12-30", start: "10:00", end: "11:45", cat: "me", title: "[ME] Dzień 8: Reguła de l'Hospitala (1^∞) + Monotoniczność i Ekstrema" },
-    { date: "2026-12-30", start: "12:00", end: "13:00", cat: "am", title: "[AM] Dzień 8: Całki trygonometryczne cz. 2 (tg(x/2)=t) i Niewymierne cz. 1" },
+    { date: "2026-12-30", start: "07:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
+    { date: "2026-12-30", start: "20:15", end: "21:15", cat: "me", title: "[ME] Dzień 8: Reguła de l'Hospitala (1^∞) + Monotoniczność i Ekstrema" },
+    { date: "2026-12-30", start: "21:15", end: "22:00", cat: "am", title: "[AM] Dzień 8: Całki trygonometryczne cz. 2 (tg(x/2)=t) i Niewymierne cz. 1" },
 
     { date: "2026-12-31", start: "10:00", end: "12:00", cat: "me", title: "[ME] Dzień 9: Wypukłość, Punkty Przegięcia i Asymptoty" },
     { date: "2026-12-31", start: "18:00", end: "23:59", cat: "free", title: "Sylwester: Stacja" },
 
-    { date: "2027-01-01", start: "14:00", end: "15:30", cat: "me", title: "[ME] Dzień 10: Próba Kolokwium 1 (A i B) na czas" },
-    { date: "2027-01-01", start: "15:30", end: "16:30", cat: "am", title: "[AM] Dzień 10: Całki niewymierne cz. 2 (Euler) i Wzory redukcyjne" },
+    { date: "2027-01-01", start: "10:30", end: "12:00", cat: "me", title: "[ME] Dzień 10: Próba Kolokwium 1 (A i B) na czas" },
+    { date: "2027-01-01", start: "12:15", end: "13:15", cat: "am", title: "[AM] Dzień 10: Całki niewymierne cz. 2 (Euler) i Wzory redukcyjne" },
+    { date: "2027-01-01", start: "15:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
 
-    { date: "2027-01-02", start: "10:00", end: "12:30", cat: "me", title: "[ME] Dzień 11: Próba Kolokwium 2 (A i B) na czas" },
-    { date: "2027-01-02", start: "12:30", end: "13:30", cat: "am", title: "[AM] Dzień 11: Całka oznaczona — Geometria i Własności" },
-    { date: "2027-01-02", start: "16:00", end: "17:00", cat: "pop", title: "[POP] Etap 3 + Commit #4: Tryb wsadowy, RAM <20MB i testy" },
+    { date: "2027-01-02", start: "07:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
+    { date: "2027-01-02", start: "20:15", end: "21:15", cat: "me", title: "[ME] Dzień 11: Próba Kolokwium 2 (A i B) na czas" },
+    { date: "2027-01-02", start: "21:15", end: "22:00", cat: "am", title: "[AM] Dzień 11: Całka oznaczona — Geometria i Własności" },
+    { date: "2027-01-02", start: "22:00", end: "22:45", cat: "pop", title: "[POP] Etap 3 + Commit #4: Tryb wsadowy, RAM <20MB i testy" },
 
-    { date: "2027-01-03", start: "10:00", end: "12:30", cat: "me", title: "[ME] Dzień 12: Dogrywka najtrudniejszych typów ME" },
-    { date: "2027-01-03", start: "12:30", end: "13:30", cat: "am", title: "[AM] Dzień 12: Obliczanie całek oznaczonych (zmiana granic, moduły)" },
+    { date: "2027-01-03", start: "07:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
+    { date: "2027-01-03", start: "20:15", end: "21:15", cat: "me", title: "[ME] Dzień 12: Dogrywka najtrudniejszych typów ME" },
+    { date: "2027-01-03", start: "21:15", end: "22:00", cat: "am", title: "[AM] Dzień 12: Obliczanie całek oznaczonych (zmiana granic, moduły)" },
 
     { date: "2027-01-04", start: "10:00", end: "12:15", cat: "me", title: "[ME] Dzień 13: Generalna próba egzaminacyjna + przegląd wzorów" },
     { date: "2027-01-04", start: "12:15", end: "13:00", cat: "am", title: "[AM] Dzień 13: Utrwalenie podstaw całek oznaczonych" },
@@ -65,8 +71,9 @@ window.SCHEDULE_DATA = {
     { date: "2027-01-05", start: "14:15", end: "16:00", cat: "school", title: "[Uczelnia] [L] Podstawy programowania gr.B (WP 106)" },
 
     { date: "2027-01-06", start: "00:00", end: "23:59", cat: "free", title: "Dzień wolny od zajęć dydaktycznych (Trzech Króli)" },
-    { date: "2027-01-06", start: "10:00", end: "13:30", cat: "am", title: "[AM] Dzień 14: Szlif całek nieoznaczonych + oznaczone (mix metod)" },
-    { date: "2027-01-06", start: "16:00", end: "17:00", cat: "pop", title: "[POP] DEADLINE STOS (23:59): Finalne testy i wysyłka" },
+    { date: "2027-01-06", start: "07:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
+    { date: "2027-01-06", start: "20:15", end: "21:00", cat: "pop", title: "[POP] DEADLINE STOS (23:59): Finalne testy i wysyłka" },
+    { date: "2027-01-06", start: "21:00", end: "22:30", cat: "am", title: "[AM] Dzień 14: Szlif całek nieoznaczonych + oznaczone (mix metod)" },
 
     { date: "2027-01-07", start: "09:15", end: "11:00", cat: "school", title: "[Uczelnia] [C] Matematyka elementarna (NE 209)" },
     { date: "2027-01-07", start: "11:15", end: "14:00", cat: "school", title: "[Uczelnia] [W] Analiza matematyczna I / Mat. elementarna (NE AUD1P)" },
@@ -77,8 +84,12 @@ window.SCHEDULE_DATA = {
     { date: "2027-01-08", start: "13:15", end: "16:00", cat: "school", title: "[Uczelnia] [W] Humanistyka dla inżynierów (NE AUD1L)" },
     { date: "2027-01-08", start: "16:30", end: "20:00", cat: "am", title: "[AM] Dzień 16: Zastosowania cz. 1 — Pola obszarów płaskich" },
 
-    { date: "2027-01-09", start: "10:00", end: "13:30", cat: "am", title: "[AM] Dzień 17: Zastosowania cz. 2 — Pola z asymptotami + Objętości" },
-    { date: "2027-01-10", start: "10:00", end: "13:30", cat: "am", title: "[AM] Dzień 18: Zastosowania cz. 3 — Długość łuku + Pole powierzchni" },
+    { date: "2027-01-09", start: "07:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
+    { date: "2027-01-09", start: "20:15", end: "22:15", cat: "am", title: "[AM] Dzień 17: Zastosowania cz. 2 — Pola z asymptotami + Objętości" },
+
+    { date: "2027-01-10", start: "07:00", end: "20:00", cat: "elektrykow", title: "[Elektryków] Zmiana techniczna" },
+    { date: "2027-01-10", start: "20:15", end: "22:15", cat: "am", title: "[AM] Dzień 18: Zastosowania cz. 3 — Długość łuku + Pole powierzchni" },
+
     { date: "2027-01-11", start: "10:00", end: "13:30", cat: "am", title: "[AM] Dzień 19: Najtrudniejsze typy całek i zastosowań" },
 
     { date: "2027-01-12", start: "08:15", end: "10:00", cat: "school", title: "[Uczelnia] [C] Analiza matematyczna I (NE 231)" },
